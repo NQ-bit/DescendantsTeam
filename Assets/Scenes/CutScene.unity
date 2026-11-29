@@ -751,7 +751,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1326445032}
-  - component: {fileID: 1326445033}
+  - component: {fileID: 1326445034}
   m_Layer: 5
   m_Name: DialogueManager
   m_TagString: Untagged
@@ -778,7 +778,7 @@ RectTransform:
   m_AnchoredPosition: {x: -34.091522, y: -193}
   m_SizeDelta: {x: 719.817, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
---- !u!114 &1326445033
+--- !u!114 &1326445034
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -787,9 +787,9 @@ MonoBehaviour:
   m_GameObject: {fileID: 1326445031}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 968f7b73d6f42b24899909e569c1a22b, type: 3}
+  m_Script: {fileID: 11500000, guid: fbf5c45642a31c54db52159827337bcd, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::CutsceneDialoguebox
+  m_EditorClassIdentifier: '::'
   dialogueText: {fileID: 193957747}
   dialogues:
   - What do you do when the darkness is all consuming?
