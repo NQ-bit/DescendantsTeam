@@ -111,8 +111,11 @@ public class DialogueManager : MonoBehaviour
             // END OF DIALOGUE
             dialogueBox.SetActive(false);
 
-            // Show arrow indicator like DialogueManager
-            arrowIndicator.ShowArrow();
+            if (arrowIndicator != null)
+            {
+                // Show arrow indicator like DialogueManager
+                arrowIndicator.ShowArrow();
+            }
         }
     }
 }
