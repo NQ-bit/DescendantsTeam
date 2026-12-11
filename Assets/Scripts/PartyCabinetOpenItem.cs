@@ -4,17 +4,28 @@ using UnityEngine;
 
 public class PartyCabinetOpenItem : MonoBehaviour
 {
-    public GameObject partyItemPanel; // UI party cabinet panel that will open
+    public GameObject partyItemPanel;
     public CabinetInkController inkController;
     public DialogueManager mainDialogueManager;
 
-
+    public HintMessage hintMessage;
+    public clueProgression progression;
 
     public void OpenCabinet()
     {
+        if (!progression.spareKeysObtained)
+        {
+            hintMessage.ShowMessage(
+                "Please find your car keys."
+            );
+
+            return;
+        }
+
         partyItemPanel.SetActive(true);
-        mainDialogueManager.enabled = false; 
-        
+
+        mainDialogueManager.enabled = false;
+
         inkController.StartCabinetDialogue();
     }
 
@@ -23,9 +34,4 @@ public class PartyCabinetOpenItem : MonoBehaviour
         partyItemPanel.SetActive(false);
         mainDialogueManager.enabled = true;
     }
-
-   /* void OnMouseDown()
-    {
-        partyItemPanel.SetActive(true);
-    } */
 }
