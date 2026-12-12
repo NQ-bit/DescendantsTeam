@@ -1,27 +1,67 @@
 using TMPro;
 using UnityEngine;
+using UnityEngine.UI;
 
 public class VHSTapesPuzzleManager : MonoBehaviour
 {
-    [Header("UI")]
-    [SerializeField] private TextMeshProUGUI codeText;
-    [SerializeField] private GameObject wrongImage;
+    [Header("TV Screen")]
+    public Image tvScreen;
 
-    [Header("Correct Code")]
-    [SerializeField] private string correctCode = "William@Here";
+    [Header("Narrative")]
+    public TMP_Text narrativeText;
 
-    public void ClickCorrectObject()
+    [Header("Screen Images")]
+    public Sprite wrongImage1;
+    public Sprite wrongImage2;
+    public Sprite wrongImage3;
+    public Sprite codeImage;
+
+    [Header("Progression")]
+    public clueProgression progression;
+
+    [Header("Code")]
+    public string cookieJarCode = "William@Here";
+
+    public void ClickTape1()
     {
-        wrongImage.SetActive(false);
-        codeText.text = "Code Found: " + correctCode;
+        narrativeText.text =
+            "Maybe it's this one?";
 
-        InventorySystem.Instance.AddCode(correctCode);
+        tvScreen.sprite = wrongImage1;
     }
 
-    public void ClickWrongObject()
+    public void ClickTape2()
     {
-        codeText.text = "";
-        wrongImage.SetActive(true);
+        narrativeText.text =
+            "For sure it's this one?";
+
+        tvScreen.sprite = wrongImage2;
+    }
+
+    public void ClickTape3()
+    {
+        narrativeText.text =
+            "Ok, why did I even create this contraption again?";
+
+        tvScreen.sprite = wrongImage3;
+    }
+
+    public void ClickTape4()
+    {
+        narrativeText.text =
+            "Finally!";
+
+        tvScreen.sprite = codeImage;
+
+        progression.tvPuzzleCompleted = true;
+      //  progression.cookieJarCodeFound = true;
+
+        Debug.Log("COOKIE JAR CODE FOUND");
+
+        if (InventorySystem.Instance != null)
+        {
+            InventorySystem.Instance.AddCode(cookieJarCode);
+        }
     }
 
     public void ClosePuzzle()
