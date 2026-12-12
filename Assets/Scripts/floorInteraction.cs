@@ -5,16 +5,33 @@ public class floorInteraction : MonoBehaviour
     public HintMessage hintMessage;
     public clueProgression progression;
 
-    public void ClickFloor()
+    public GameObject respinToolImage;
+
+    public void ClickTable()
     {
-        if (!progression.respinToolFound)
+        if (!progression.remoteFixed)
         {
             hintMessage.ShowMessage(
-                "Mystery item locked. Please check the TV."
+                "Nothing useful here."
             );
             return;
         }
 
-        Debug.Log("Floor Puzzle Open");
+        if (!progression.respinToolFound)
+        {
+            progression.respinToolFound = true;
+
+            respinToolImage.SetActive(true);
+
+            hintMessage.ShowMessage(
+                "You found the respin tool."
+            );
+
+            return;
+        }
+
+        hintMessage.ShowMessage(
+            "Nothing else useful here."
+        );
     }
 }

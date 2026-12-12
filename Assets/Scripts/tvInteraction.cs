@@ -6,6 +6,10 @@ public class tvInteraction : MonoBehaviour
     public HintMessage hintMessage;
     public clueProgression progression;
 
+    public VHSPuzzleOpener puzzleOpener;
+
+    public GameObject batteries;
+
     public void ClickTV()
     {
         if (!progression.remoteFound)
@@ -29,13 +33,16 @@ public class tvInteraction : MonoBehaviour
             progression.remoteFixed = true;
             progression.tvUnlocked = true;
 
+            batteries.SetActive(false);
+
             hintMessage.ShowMessage(
-                "The TV can now be used."
+                "You inserted the batteries into the remote. The TV can now be used."
             );
 
             return;
         }
 
+        // NEW SECTION
         if (!progression.respinToolFound)
         {
             hintMessage.ShowMessage(
@@ -45,6 +52,7 @@ public class tvInteraction : MonoBehaviour
             return;
         }
 
-        Debug.Log("OPEN VHS PUZZLE");
+        // VHS puzzle only opens after respin tool found
+        puzzleOpener.OpenPuzzle();
     }
 }
