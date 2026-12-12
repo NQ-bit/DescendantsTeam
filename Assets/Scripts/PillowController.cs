@@ -20,6 +20,8 @@ public class PillowController : MonoBehaviour
 
     private AudioSource audioSource;
 
+    public clueProgression progression;
+
     void Start()
     {
         audioSource = GetComponent<AudioSource>();
@@ -29,13 +31,16 @@ public class PillowController : MonoBehaviour
 
     public void ClickCorrectPillow()
     {
+        progression.batteriesFound = true;
+
+        Debug.Log("BATTERIES FOUND");
+
         audioSource.PlayOneShot(foundBatterySound);
 
         popupText.text = "You have found the batteries behind the pillow!";
 
         noButton.SetActive(false);
 
-        // Hide pillow images when popup shows
         pillowImageLeft.SetActive(false);
         pillowImageRight.SetActive(false);
 

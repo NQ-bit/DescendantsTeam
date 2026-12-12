@@ -8,11 +8,31 @@ public class tvInteraction : MonoBehaviour
 
     public void ClickTV()
     {
-        if (!progression.remoteFixed)
+        if (!progression.remoteFound)
         {
             hintMessage.ShowMessage(
                 "To watch a show, please find the remote."
             );
+            return;
+        }
+
+        if (!progression.batteriesFound)
+        {
+            hintMessage.ShowMessage(
+                "Please find the batteries to fix the remote."
+            );
+            return;
+        }
+
+        if (!progression.remoteFixed)
+        {
+            progression.remoteFixed = true;
+            progression.tvUnlocked = true;
+
+            hintMessage.ShowMessage(
+                "The TV can now be used."
+            );
+
             return;
         }
 
@@ -21,9 +41,10 @@ public class tvInteraction : MonoBehaviour
             hintMessage.ShowMessage(
                 "Please find the respin tool to fix the VHS tapes."
             );
+
             return;
         }
 
-        Debug.Log("TV Unlocked");
+        Debug.Log("OPEN VHS PUZZLE");
     }
 }

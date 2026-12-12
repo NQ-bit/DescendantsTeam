@@ -18,6 +18,8 @@ public class DrawerSystemManager : MonoBehaviour
 
     private AudioSource audioSource;
 
+    public clueProgression progression;
+
     void Start()
     {
         audioSource = GetComponent<AudioSource>();
@@ -39,24 +41,18 @@ public class DrawerSystemManager : MonoBehaviour
 
     public void KeepItem()
     {
+        progression.remoteFound = true;
+
+        Debug.Log("REMOTE FOUND");
+
         audioSource.PlayOneShot(foundItemSound);
 
-        // Show the message
-        PopupText.text = "Good job, you have found the remote, but now you need to find the batteries.";
+        PopupText.text =
+            "Good job, you have found the remote, but now you need to find the batteries.";
 
-        // Wait for the sound to finish, then close everything
-        StartCoroutine(CloseAfterSound(foundItemSound.length));
-
-        // inventory system here
-        // InventorySystem.Instance.AddItem("ItemName");
-
-        // Hide the NO button so the player cannot decline
         noButton.SetActive(false);
 
-        // Time period the text will showup for 
-        StartCoroutine(WaitBeforeClosing(100f));
-
-        // CloseAll();
+        StartCoroutine(WaitBeforeClosing(5f));
     }
 
     public void DeclineItem()

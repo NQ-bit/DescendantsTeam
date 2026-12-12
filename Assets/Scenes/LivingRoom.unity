@@ -1532,7 +1532,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 5612582398515155126, guid: b5a96fcdf87f14cda80df584201e372e, type: 3}
+  m_Sprite: {fileID: 2423981262441948259, guid: 4c8d75a61eb47c144a0bce7b6392fb04, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -2939,7 +2939,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::cabinetArea
   objectViewer: {fileID: 356150626}
-  jarSprite: {fileID: 5612582398515155126, guid: b5a96fcdf87f14cda80df584201e372e, type: 3}
+  jarSprite: {fileID: 2423981262441948259, guid: 4c8d75a61eb47c144a0bce7b6392fb04, type: 3}
   audioSource: {fileID: 619447410}
   cabinetSound: {fileID: 8300000, guid: 1ae8590069014a44aba249442f78ae95, type: 3}
 --- !u!82 &619447410
@@ -3707,6 +3707,7 @@ MonoBehaviour:
   batteries: {fileID: 1400532622}
   pillowImageLeft: {fileID: 1866824178}
   pillowImageRight: {fileID: 1274370874}
+  progression: {fileID: 1066179485}
 --- !u!82 &788425479
 AudioSource:
   m_ObjectHideFlags: 0
@@ -4592,7 +4593,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 7551249463551562937, guid: 9f6bab23a6b35f145b02606b373831b4, type: 3}
+  m_Sprite: {fileID: -3885538004110722, guid: 4a51069e6d449414a91be4e469e74a09, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -6680,7 +6681,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -5114701095036696534, guid: a712b3109132dab44bb1afbee57d0241, type: 3}
+  m_Sprite: {fileID: 3163558430974303233, guid: 3d6437346e72d83419665052ecfea769, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -8416,8 +8417,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -595.708, y: -99.11}
-  m_SizeDelta: {x: 283.098, y: 198.22}
+  m_AnchoredPosition: {x: -694.8, y: -132}
+  m_SizeDelta: {x: 265.6094, y: 187.7268}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1866824180
 MonoBehaviour:
@@ -8495,7 +8496,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 2235604351776592877, guid: a712b3109132dab44bb1afbee57d0241, type: 3}
+  m_Sprite: {fileID: -9099686267126144895, guid: ee6897faa5d106f41b4013e835904400, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -8919,8 +8920,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -308, y: 185}
-  m_SizeDelta: {x: 333.561, y: 246.097}
+  m_AnchoredPosition: {x: 42.01367, y: 218}
+  m_SizeDelta: {x: 256.6111, y: 130.6722}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1932204999
 MonoBehaviour:
@@ -9029,6 +9030,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DrawerItem
   itemName: Old Remote
+  progression: {fileID: 1066179485}
 --- !u!1 &1964502875
 GameObject:
   m_ObjectHideFlags: 0
@@ -9357,6 +9359,7 @@ MonoBehaviour:
   noButton: {fileID: 924103160}
   drawerOpenSound: {fileID: 8300000, guid: 7a69f15155f2b7d4d9ef4f88ef336f0c, type: 3}
   drawerCloseSound: {fileID: 8300000, guid: 80b447a9b16f91a48a417d641ecb6a6d, type: 3}
+  progression: {fileID: 1066179485}
 --- !u!1 &2026417252
 GameObject:
   m_ObjectHideFlags: 0
