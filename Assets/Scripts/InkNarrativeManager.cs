@@ -1,8 +1,8 @@
 using Ink.Runtime;
-using Ink.UnityIntegration;
+//using Ink.UnityIntegration;
 using TMPro;
 using UnityEngine;
-using static UnityEditor.Rendering.MaterialUpgrader;
+//using static UnityEditor.Rendering.MaterialUpgrader;
 
 public class InkNarrativeManager : MonoBehaviour
 {
