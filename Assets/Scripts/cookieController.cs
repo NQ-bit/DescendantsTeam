@@ -26,6 +26,7 @@ public class cookieController : MonoBehaviour
         else
         {
             lockedMessageText.gameObject.SetActive(false);
+            progression.secretItemFound = true;
         }
     }
 

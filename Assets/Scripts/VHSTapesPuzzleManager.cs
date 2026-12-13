@@ -54,6 +54,8 @@ public class VHSTapesPuzzleManager : MonoBehaviour
         tvScreen.sprite = codeImage;
 
         progression.tvPuzzleCompleted = true;
+        progression.safeCodeFound = true;
+        progression.spareKeysObtained = true;
       //  progression.cookieJarCodeFound = true;
 
         Debug.Log("COOKIE JAR CODE FOUND");

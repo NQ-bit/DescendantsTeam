@@ -1,5 +1,6 @@
 using TMPro;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class DoorInteraction : MonoBehaviour
 {
@@ -16,6 +17,19 @@ public class DoorInteraction : MonoBehaviour
             return;
         }
 
-        Debug.Log("Door unlocked");
+        
+        if (progression.spareKeysObtained && progression.secretItemFound)
+        {
+            hintMessage.ShowMessage(
+                "You're ready to go."
+            );
+            Debug.Log("Door unlocked");
+            
+            return;
+        }
     }
+    public void LoadScene(string sceneName)
+        {
+            SceneManager.LoadScene(sceneName);
+        }
 }
