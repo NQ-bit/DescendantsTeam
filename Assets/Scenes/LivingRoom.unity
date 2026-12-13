@@ -9619,7 +9619,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2cd4ddf53083b7b44a1fe5d276df9722, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::VHSPuzzleOpener
-  puzzlePrefab: {fileID: 2003276099}
+  tvPuzzlePanel: {fileID: 2003276099}
 --- !u!114 &1789132396
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -10791,7 +10791,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::VHSTapesPuzzleManager
   tvScreen: {fileID: 602093352}
-  narrativeText: {fileID: 0}
+  narrativeText: {fileID: 1702290664}
   wrongImage1: {fileID: 5850713171923680912, guid: 854649be31746f444bf6ed7a12222f53, type: 3}
   wrongImage2: {fileID: -976275725431189729, guid: d0bb195a26b8189429009ca7cbfdf91d, type: 3}
   wrongImage3: {fileID: 6898018503740639457, guid: 960bf3420f8d9b9468e945838614f73c, type: 3}
