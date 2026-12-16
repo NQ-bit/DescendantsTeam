@@ -106,12 +106,24 @@ public class DrawerSystemManager : MonoBehaviour
         noButton.SetActive(true);
     }
 
-   /* private void CloseAll()
+    public void CloseDrawer()
     {
         audioSource.PlayOneShot(drawerCloseSound);
-        itemPopupPanel.SetActive(false);
+
         drawerPanel.SetActive(false);
-    } */
+
+        couchSystem.SetActive(true);
+        clock.SetActive(true);
+
+        noButton.SetActive(true);
+    }
+
+    /* private void CloseAll()
+     {
+         audioSource.PlayOneShot(drawerCloseSound);
+         itemPopupPanel.SetActive(false);
+         drawerPanel.SetActive(false);
+     } */
 
 
     /* private void CloseAll()
