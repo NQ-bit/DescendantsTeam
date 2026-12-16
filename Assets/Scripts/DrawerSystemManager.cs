@@ -20,6 +20,12 @@ public class DrawerSystemManager : MonoBehaviour
 
     public clueProgression progression;
 
+    public GameObject clock;
+    public GameObject pillowLeft;
+    public GameObject pillowRight;
+
+    public GameObject couchSystem; 
+
     void Start()
     {
         audioSource = GetComponent<AudioSource>();
@@ -31,7 +37,11 @@ public class DrawerSystemManager : MonoBehaviour
     public void OpenDrawer()
     {
         audioSource.PlayOneShot(drawerOpenSound, 3.0f);
+
         drawerPanel.SetActive(true);
+
+        couchSystem.SetActive(false);
+        clock.SetActive(false);
     }
 
     public void ShowItemPopup()
@@ -71,6 +81,10 @@ public class DrawerSystemManager : MonoBehaviour
         itemPopupPanel.SetActive(false);
         drawerPanel.SetActive(false);
 
+        clock.SetActive(true);
+        pillowLeft.SetActive(true);
+        pillowRight.SetActive(true);
+
         noButton.SetActive(true);
     }
 
@@ -83,6 +97,10 @@ public class DrawerSystemManager : MonoBehaviour
         // After waiting, close everything
         itemPopupPanel.SetActive(false);
         drawerPanel.SetActive(false);
+
+        clock.SetActive(true);
+        pillowLeft.SetActive(true);
+        pillowRight.SetActive(true);
 
         // Re-enable NO button for next time
         noButton.SetActive(true);

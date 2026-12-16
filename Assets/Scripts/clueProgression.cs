@@ -12,6 +12,8 @@ public class clueProgression : MonoBehaviour
     public bool respinToolFound = false;
     public bool tvPuzzleCompleted = false;
 
+    public bool cookieJarCodeFound = false;
+
     public bool secretItemFound = false;
     public bool keysFound = false;
     public bool safeCodeFound = false;
