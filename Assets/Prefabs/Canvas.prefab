@@ -804,6 +804,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LivingroomDiaryOpenClose
   diaryPanel: {fileID: 4042503017696432281}
+  narrativeManager: {fileID: 0}
+  diaryNarrative: {fileID: 0}
 --- !u!1 &2108479098729147402
 GameObject:
   m_ObjectHideFlags: 0
