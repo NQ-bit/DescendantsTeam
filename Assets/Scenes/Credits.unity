@@ -295,8 +295,9 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   m_text: "\n\n\n\nProject Manager / UI /UX\nNia Bellamy\n\nArtist / Narrative\nJepzury
-    Mendoza\n\nGame Design / Level Design\nUlises Diaz\n\nNarrative / Artist\nJessica
-    Israel\n\n Sound / Narrative \nSean Kekahuna JR\n\nProgrammer \nNowah Quanteh\n"
+    Mendoza\n\nGame Design / Level Design\nUlises Diaz\n\nNarrative / Supporting
+    Artist\nJessica Israel\n\nSound / Narrative \nSean Kekahuna JR\n\nProgrammer
+    \nNowah Quanteh\n"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
